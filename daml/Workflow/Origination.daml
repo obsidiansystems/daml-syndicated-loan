@@ -566,7 +566,7 @@ template FundingInterest
           None -> fail "Loan terms do not include this lender"
           Some myAmount -> do
             assertMsg "Interest offered does not exceed agreed upon rate" $
-              rate >= this.rate
+              this.rate <= loanAgreement.loanTerms.rate
             assertMsg "Amount required exceeds agreed upon amount" $
               this.amount >= myAmount
             exercise agreementCid PendingLoanAgreement_Sign with

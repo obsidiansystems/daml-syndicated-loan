@@ -159,6 +159,17 @@ originationTests ps@LedgerParties{..} PreOrigination{..} = do
     aliceAcceptedLoanOfferCid <- testExercise ps borrower_alice aliceLoanOfferCid SyndicatedLoanOffer_Accept
     testVisibility "AcceptedLoanOffer" ps [borrower_alice, agent_charlie] aliceAcceptedLoanOfferCid
 
+    -- An agreement offered below a lender's bid rate must be rejected when that lender signs.
+    let RatePerAnnum clearingRate = fundingSelection_ratePerAnnum
+    lowBallOfferCid <- submit agent_charlie $ exerciseCmd aliceMandateLetterCid AcceptedMandateLetter_CreateOffer with
+        rate = RatePerAnnum (clearingRate - 0.001)
+    lowBallAcceptedCid <- submit borrower_alice $ exerciseCmd lowBallOfferCid SyndicatedLoanOffer_Accept
+    lowBallProcessCid <- submit agent_charlie $ exerciseCmd aliceApplicationCid AcceptedLoanApplication_StartProcess
+    test "Lenders will not sign an agreement below their offered rate" $
+      submitMustFail agent_charlie $ exerciseCmd lowBallProcessCid LoanApplicationProcess_CreatePendingLoanAgreement with
+        borrower_commitment = lowBallAcceptedCid
+        lender_commitments = fundingSelection_selected
+
     -- With the assent of all parties with consideration, the agent can produce the signed loan agreement, pending settlement details
     signedPendingLoanAgreementCid <- testExercise ps agent_charlie aliceApplicationProcessCid LoanApplicationProcess_CreatePendingLoanAgreement with
         borrower_commitment = aliceAcceptedLoanOfferCid
