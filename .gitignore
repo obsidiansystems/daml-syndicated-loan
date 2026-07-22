@@ -1,3 +1,5 @@
 .daml
 *.dar
 log*
+AGENTS.md
+TODO.md

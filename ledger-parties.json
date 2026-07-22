@@ -1,14 +1,12 @@
 {
-    "borrower_bob": "ledger-party-6abb5ff1-51fa-4be1-932a-fe881f60208f::12203900379f473b2e098b0397105491cdd335a6ec76082af9d3f054b9a7ec3aec51",
-    "agent_debbie": "ledger-party-4aa4c37c-eca5-457e-b05d-0fa8a510b00d::12203900379f473b2e098b0397105491cdd335a6ec76082af9d3f054b9a7ec3aec51",
-    "lender_hortense": "ledger-party-812bcaec-33a5-4ae7-8073-8386386f22f4::12203900379f473b2e098b0397105491cdd335a6ec76082af9d3f054b9a7ec3aec51",
     "borrower_alice": "ledger-party-e02547c9-b39a-47d4-8cdd-d66eed1a2b70::12203900379f473b2e098b0397105491cdd335a6ec76082af9d3f054b9a7ec3aec51",
-    "lender_gary": "ledger-party-a384aa68-52e1-42cc-9f5f-7d5c9cdcfb03::12203900379f473b2e098b0397105491cdd335a6ec76082af9d3f054b9a7ec3aec51",
-    "fed_ingrid": "ledger-party-7bd35f31-c3c8-4f04-8aa6-bf0c088d9e67::12203900379f473b2e098b0397105491cdd335a6ec76082af9d3f054b9a7ec3aec51",
-    "dylan_green_obsidian_systems": "ledger-party-2d4677d6-ef84-42f6-a662-bc7425d8c64d::12203900379f473b2e098b0397105491cdd335a6ec76082af9d3f054b9a7ec3aec51",
-    "underwriter_emma": "ledger-party-4664118d-8ad3-43ef-a58d-7a2c08a81fc2::12203900379f473b2e098b0397105491cdd335a6ec76082af9d3f054b9a7ec3aec51",
+    "borrower_bob": "ledger-party-6abb5ff1-51fa-4be1-932a-fe881f60208f::12203900379f473b2e098b0397105491cdd335a6ec76082af9d3f054b9a7ec3aec51",
     "agent_charlie": "ledger-party-801ac58d-e3ee-4dd5-afe5-22cb983329cd::12203900379f473b2e098b0397105491cdd335a6ec76082af9d3f054b9a7ec3aec51",
+    "agent_debbie": "ledger-party-4aa4c37c-eca5-457e-b05d-0fa8a510b00d::12203900379f473b2e098b0397105491cdd335a6ec76082af9d3f054b9a7ec3aec51",
+    "underwriter_emma": "ledger-party-4664118d-8ad3-43ef-a58d-7a2c08a81fc2::12203900379f473b2e098b0397105491cdd335a6ec76082af9d3f054b9a7ec3aec51",
     "underwriter_fred": "ledger-party-065497d3-a3cf-472c-bfa5-f043c4de1240::12203900379f473b2e098b0397105491cdd335a6ec76082af9d3f054b9a7ec3aec51",
-    "public": "public::12203900379f473b2e098b0397105491cdd335a6ec76082af9d3f054b9a7ec3aec51",
-    "userAdmin": "useradmin::12203900379f473b2e098b0397105491cdd335a6ec76082af9d3f054b9a7ec3aec51"
+    "lender_gary": "ledger-party-a384aa68-52e1-42cc-9f5f-7d5c9cdcfb03::12203900379f473b2e098b0397105491cdd335a6ec76082af9d3f054b9a7ec3aec51",
+    "lender_hortense": "ledger-party-812bcaec-33a5-4ae7-8073-8386386f22f4::12203900379f473b2e098b0397105491cdd335a6ec76082af9d3f054b9a7ec3aec51",
+    "lender_rue": "REPLACE_WITH_LENDER_RUE_PARTY_ID",
+    "fed": "ledger-party-7bd35f31-c3c8-4f04-8aa6-bf0c088d9e67::12203900379f473b2e098b0397105491cdd335a6ec76082af9d3f054b9a7ec3aec51"
 }
