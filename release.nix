@@ -1,5 +1,5 @@
 let
-  damlSdk = import ./dep/nix-daml-sdk {};
+  damlSdk = import ./dep/nix-daml-sdk { sdkVersion = "2.10.4"; };
   pkgs = import ./dep/nixpkgs {};
   # Checks to make sure were only importing a subset of modules from daml-finance
   excludeWorkflowModules = builtins.concatStringsSep "|" [
