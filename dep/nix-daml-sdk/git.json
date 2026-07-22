@@ -1,8 +1,8 @@
 {
-  "url": "ssh://git@code.obsidian.systems/daml/nix-daml-sdk",
-  "rev": "c7f18a8f6464b0e47eb66308d387d2574fcd789a",
-  "sha256": "05hwcjfsin4fy68krb9qk30lfnaw33lx9nrhsv6vj9d8j3lzg2gc",
-  "private": true,
+  "url": "https://github.com/obsidiansystems/nix-daml-sdk",
+  "rev": "d193c0f7129e8bd5930b40677ca101b89c62555d",
+  "sha256": "1nw3xmzmdf7vj38gh1a47xpqaa7zflakivzmzjnqpk8yyii8aggn",
+  "private": false,
   "fetchSubmodules": false,
   "branch": "master"
 }
